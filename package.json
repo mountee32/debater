@@ -17,7 +17,7 @@
     "logs": "json-server --watch db.json --port 3001"
   },
   "dependencies": {
-    "axios": "^1.6.7",
+    "axios": "^1.15.2",
     "ci-info": "^2.0.0",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
